@@ -1,0 +1,1 @@
+How to handle the state of the components on language change
